@@ -1,0 +1,19 @@
+#include<stdio.h>
+#include<conio.h>
+main()
+{
+    int age;
+    clrscr();
+    printf("\n Enter your age.");
+    scanf("%d",&age);
+    
+    if(age>=18)
+    {
+        printf("\n You are eligible for voting.");
+    }
+    else
+    {
+        printf("\n You are not eligible for voting.");
+    }
+    getch();
+}
